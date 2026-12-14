@@ -1,74 +1,144 @@
-# JRBA AI/ML Developer Assessment
+# \# JRBA AI/ML Developer Assessment
 
-[![Tests](https://github.com/santhoshp18/jrba-aiml-urk23ec3007/actions/workflows/tests.yml/badge.svg)](https://github.com/santhoshp18/jrba-aiml-urk23ec3007/actions/workflows/tests.yml)
+# 
 
-**Student:** SANTHOSH P  
-**Register number:** URK23EC3007  
-**College code:** 777
+# \[!\[Tests](https://github.com/santhoshp18/jrba-aiml-urk23ec3007/actions/workflows/tests.yml/badge.svg)](https://github.com/santhoshp18/jrba-aiml-urk23ec3007/actions/workflows/tests.yml)
 
-## Setup
+# 
 
-Requirements: Python 3.10–3.13.
+# \*\*Student:\*\* SANTHOSH P  
 
-Create and activate a virtual environment on Windows:
+# \*\*Register number:\*\* URK23EC3007  
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
+# \*\*College code:\*\* 777
 
-Place the official CSV files in the `data/` directory. They are included in this repository.
+# 
 
-## Required commands
+# \## Setup
 
-### Task 1: Data cleaning and EDA
+# 
 
-```bash
-python prep.py data/customers.csv
-```
+# Requirements: Python 3.10–3.13.
 
-Generates:
-- `out/customers_clean.csv`
-- `out/eda.png`
+# 
 
-### Task 2: Customer churn prediction
+# Create and activate a virtual environment on Windows:
 
-```bash
-python train.py
-```
+# 
 
-Compares churn prediction models, evaluates fairness and demonstrates data leakage. Generates `out/metrics.json`.
+# ```bash
 
-### Task 3: Support ticket classification
+# python -m venv .venv
 
-```bash
-python tickets.py "Net not working since morning"
-```
+# .venv\\Scripts\\activate
 
-Classifies a support ticket and reports prediction confidence.
+# pip install -r requirements.txt
 
-### Task 4: Automated testing
+# ```
 
-```bash
-python -m pytest -v
-```
+# 
 
-Runs the automated test suite.
+# The official CSV files are included in the `data/` directory.
 
-## Project structure
+# 
 
-- `prep.py` — Data cleaning and exploratory analysis
-- `train.py` — Customer churn prediction
-- `tickets.py` — Support ticket classification
-- `ml_utils.py` — Shared machine learning utilities
-- `tests/` — Automated tests
-- `data/` — Official input datasets
-- `out/` — Generated output files
-- `.github/workflows/` — GitHub Actions CI configuration
-- `AI_LOG.md` — AI usage record
-- `BUGS.md` — Bug fix documentation
-- `MODEL_CARD.md` — Model documentation
-- `REPORT.md` — Assessment report
+# \## Required commands
 
-**Repository name:** `jrba-aiml-urk23ec3007`
+# 
+
+# \### Task 1: Data cleaning and EDA
+
+# 
+
+# ```bash
+
+# python prep.py data/customers.csv
+
+# ```
+
+# 
+
+# Generates `out/customers\_clean.csv` and `out/eda.png`.
+
+# 
+
+# \### Task 2: Customer churn prediction
+
+# 
+
+# ```bash
+
+# python train.py
+
+# ```
+
+# 
+
+# Compares churn models, evaluates fairness and demonstrates data leakage. Generates `out/metrics.json`.
+
+# 
+
+# \### Task 3: Support ticket classification
+
+# 
+
+# ```bash
+
+# python tickets.py "Net not working since morning"
+
+# ```
+
+# 
+
+# Classifies a support ticket and reports prediction confidence.
+
+# 
+
+# \### Task 4: Automated testing
+
+# 
+
+# ```bash
+
+# python -m pytest -v
+
+# ```
+
+# 
+
+# Runs the automated test suite.
+
+# 
+
+# \## Project structure
+
+# 
+
+# \- `prep.py` — Data cleaning and exploratory analysis
+
+# \- `train.py` — Customer churn prediction
+
+# \- `tickets.py` — Support ticket classification
+
+# \- `ml\_utils.py` — Shared machine learning utilities
+
+# \- `tests/` — Automated tests
+
+# \- `data/` — Official input datasets
+
+# \- `out/` — Generated output files
+
+# \- `.github/workflows/` — GitHub Actions CI configuration
+
+# \- `AI\_LOG.md` — AI usage record
+
+# \- `BUGS.md` — Bug fix documentation
+
+# \- `MODEL\_CARD.md` — Model documentation
+
+# \- `REPORT.md` — Assessment report
+
+# 
+
+# \*\*Repository name:\*\* `jrba-aiml-urk23ec3007`
+
